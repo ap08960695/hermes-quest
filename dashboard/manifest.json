@@ -3,7 +3,7 @@
   "label": "Hermes Quest",
   "description": "Pixel RPG activity viewer with live events and replay controls",
   "icon": "Gamepad2",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "tab": {
     "path": "/hermes-quest",
     "position": "after:sessions"

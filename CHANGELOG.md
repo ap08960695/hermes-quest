@@ -6,6 +6,13 @@ and releases follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## Unreleased
 
+## v0.1.7 - 2026-10-18
+
+### Fixed
+
+- Seek replay message windows before reading historical bodies, preserving
+  replay and event payloads while reducing unnecessary history reads.
+
 ## v0.1.6 - 2026-10-14
 
 ### Changed
